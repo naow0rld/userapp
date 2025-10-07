@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 30px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: 20px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>Form Input Data</h1>
+  <form action="/submit" method="POST" enctype="multipart/form-data">
+    <label>Nama:</label>
+    <input type="text" name="nama" required />
+
+    <label>Email:</label>
+    <input type="email" name="email" required />
+
+    <label>Telepon:</label>
+    <input type="text" name="telepon" required />
+
+    <label>Upload File:</label>
+    <input type="file" name="file" />
+
+    <button type="submit">Simpan Data</button>
+  </form>
+</body>
+</html>
