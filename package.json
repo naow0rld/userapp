@@ -1,18 +1,23 @@
 {
   "name": "userapp",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Simple Railway App with PostgreSQL",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Shazia El Hamid",
   "license": "ISC",
   "dependencies": {
     "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
     "express": "^5.1.0",
     "multer": "^2.0.2",
     "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
   }
 }
